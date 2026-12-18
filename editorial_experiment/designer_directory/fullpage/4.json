@@ -1,0 +1,1572 @@
+{
+  "date": "2026-11-20",
+  "elements": [
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.109375,
+        "w": 95,
+        "x": 10.3671875,
+        "y": 10.3671875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Yang-Jang."
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.109375,
+        "w": 202,
+        "x": 115.3671875,
+        "y": 10.3671875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Custom Projects"
+    },
+    {
+      "complete": false,
+      "kind": "svg",
+      "rect": {
+        "h": 13.6796875,
+        "w": 13.6796875,
+        "x": 327.3671875,
+        "y": 11.53125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "cover",
+        "position": "absolute",
+        "text-align": "left"
+      },
+      "tag": "svg",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": "svg",
+      "rect": {
+        "h": 13.6796875,
+        "w": 13.6796875,
+        "x": 343.6015625,
+        "y": 11.53125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "cover",
+        "position": "absolute",
+        "text-align": "left"
+      },
+      "tag": "svg",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 95,
+        "x": 10.3671875,
+        "y": 49.203125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Moneygraphy Gulim"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 202,
+        "x": 115.3671875,
+        "y": 49.203125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Typeface | Basic Latin, Hangeul\n\nSingle Style\n\n2 Weights\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2025\n\n\n\n\n\n\nViva Republica"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 47.046875,
+        "x": 115.3671875,
+        "y": 50.203125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Category"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 22.1640625,
+        "x": 115.3671875,
+        "y": 135.75
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Year"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 30.2734375,
+        "x": 115.3671875,
+        "y": 187.078125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Client"
+    },
+    {
+      "complete": false,
+      "kind": "svg",
+      "rect": {
+        "h": 30,
+        "w": 30,
+        "x": 342.3671875,
+        "y": 340.890625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "left"
+      },
+      "tag": "svg",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": "svg",
+      "rect": {
+        "h": 30,
+        "w": 30,
+        "x": 1224.6328125,
+        "y": 340.890625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "left"
+      },
+      "tag": "svg",
+      "text": ""
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 613.3984375,
+        "w": 942.265625,
+        "x": 327.1328125,
+        "y": 49.1953125
+      },
+      "src": "https://freight.cargo.site/w/1000/i/V2644437264230207643707527085092/YJ_portfolio_117.png",
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "cover",
+        "position": "absolute",
+        "text-align": "left"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 95,
+        "x": 10.3671875,
+        "y": 746.5078125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "LG TWINS Exciting"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 202,
+        "x": 115.3671875,
+        "y": 746.5078125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Typeface | Basic Latin, Hangeul\n\nSingle Style\n\n2 Weights\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2024-2025\n\n\n\n\nLG Sports\n\n\n\nPLUM SPECTRUM"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 47.046875,
+        "x": 115.3671875,
+        "y": 747.5078125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Category"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 22.1640625,
+        "x": 115.3671875,
+        "y": 833.0546875
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Year"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 30.2734375,
+        "x": 115.3671875,
+        "y": 884.3828125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Client"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 78.640625,
+        "x": 115.3671875,
+        "y": 935.7109375
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Graphic Design"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 613.3984375,
+        "w": 942.265625,
+        "x": 327.3671875,
+        "y": 746.5
+      },
+      "src": "https://freight.cargo.site/w/1000/i/C2644441133139629199106625715236/YJ_portfolio_115.png",
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "cover",
+        "position": "absolute",
+        "text-align": "left"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 95,
+        "x": 10.3671875,
+        "y": 1443.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "LG TWINS Invincible"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 202,
+        "x": 115.3671875,
+        "y": 1443.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Typeface | Basic Latin, Hangeul\n\nSingle Style\n\n2 Weights\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2024\n\n\n\n\nLG Sports\n\n\n\nPLUM SPECTRUM"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 47.046875,
+        "x": 115.3671875,
+        "y": 1444.8125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Category"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 22.1640625,
+        "x": 115.3671875,
+        "y": 1530.359375
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Year"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 30.2734375,
+        "x": 115.3671875,
+        "y": 1581.6875
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Client"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 78.640625,
+        "x": 115.3671875,
+        "y": 1633.015625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Graphic Design"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 613.3984375,
+        "w": 942.265625,
+        "x": 327.3984375,
+        "y": 1443.8046875
+      },
+      "src": "https://freight.cargo.site/w/1000/i/R2644443517159939797181657463844/YJ_portfolio_109.png",
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "cover",
+        "position": "absolute",
+        "text-align": "left"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 95,
+        "x": 10.3671875,
+        "y": 2141.1171875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Arte Basic"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 202,
+        "x": 115.3671875,
+        "y": 2141.1171875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Logotype\n\nTypeface | Basic Latin, Hangeul\n\nSingle Style\n\nSingle Weight\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2024\n\n\n\n\nArte\n\n\n\nStrike Communications"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 47.046875,
+        "x": 115.3671875,
+        "y": 2142.1171875
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Category"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 22.1640625,
+        "x": 115.3671875,
+        "y": 2244.7734375
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Year"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 30.2734375,
+        "x": 115.3671875,
+        "y": 2296.1015625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Client"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 77.0625,
+        "x": 115.3671875,
+        "y": 2347.4296875
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Identity Design"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 613.3984375,
+        "w": 942.265625,
+        "x": 327.1328125,
+        "y": 2141.109375
+      },
+      "src": "https://freight.cargo.site/w/1000/i/Y2644445979468232244080026270756/YJ_portfolio_105.png",
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "cover",
+        "position": "absolute",
+        "text-align": "left"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 95,
+        "x": 10.3671875,
+        "y": 2838.421875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "TeamFresh"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 202,
+        "x": 115.3671875,
+        "y": 2838.421875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Logotype\n\nTypeface | Basic Latin, Hangeul\n\nSingle Style\n\nSingle Weight\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2024\n\n\n\n\nTeamFresh\n\n\n\nPLUM SPECTRUM"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 47.046875,
+        "x": 115.3671875,
+        "y": 2839.421875
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Category"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 22.1640625,
+        "x": 115.3671875,
+        "y": 2942.078125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Year"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 30.2734375,
+        "x": 115.3671875,
+        "y": 2993.40625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Client"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 77.0625,
+        "x": 115.3671875,
+        "y": 3044.734375
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Identity Design"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 613.3984375,
+        "w": 942.265625,
+        "x": 327.3671875,
+        "y": 2838.4140625
+      },
+      "src": "https://freight.cargo.site/w/1000/i/Z2644480213710647485361716411428/YJ_portfolio_103.png",
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "cover",
+        "position": "absolute",
+        "text-align": "left"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 95,
+        "x": 10.3671875,
+        "y": 3535.7265625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Hanwha Eagles"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 202,
+        "x": 115.3671875,
+        "y": 3535.7265625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Typeface | Hangeul\n\nSingle Style\n\nSingle Weight\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2024\n\n\n\n\nHanwha Eagles\n\n\n\nGrid\n\nMatthew Wolff Design\n\n\n\n\nType Supply"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 47.046875,
+        "x": 115.3671875,
+        "y": 3536.7265625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Category"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 22.1640625,
+        "x": 115.3671875,
+        "y": 3622.2734375
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Year"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 30.2734375,
+        "x": 115.3671875,
+        "y": 3673.6015625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Client"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 77.0625,
+        "x": 115.3671875,
+        "y": 3724.9296875
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Identity Design"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 94.3125,
+        "x": 115.3671875,
+        "y": 3793.3671875
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Basic Latin Design"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 613.3984375,
+        "w": 942.265625,
+        "x": 327.3984375,
+        "y": 3535.71875
+      },
+      "src": "https://freight.cargo.site/w/1000/i/D2644482848994059111434550721572/YJ_portfolio_97.png",
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "cover",
+        "position": "absolute",
+        "text-align": "left"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 95,
+        "x": 10.3671875,
+        "y": 4233.03125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "NHN sans KR"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 202,
+        "x": 115.3671875,
+        "y": 4233.03125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Typeface | Hangeul\n\nSingle Style\n\n3 Weights\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2024-2025\n\n\n\n\nNHN\n\n\n\n\n\nNippon Design Center"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 47.046875,
+        "x": 115.3671875,
+        "y": 4234.03125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Category"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 22.1640625,
+        "x": 115.3671875,
+        "y": 4319.578125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Year"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 30.2734375,
+        "x": 115.3671875,
+        "y": 4370.90625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Client"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 94.3125,
+        "x": 115.3671875,
+        "y": 4422.234375
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Basic Latin Design"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 95,
+        "x": 10.3671875,
+        "y": 4930.3359375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "TGP Sans"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 202,
+        "x": 115.3671875,
+        "y": 4930.3359375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Typeface | Basic Latin, Hangeul\n\nSingle Style\n\nSingle Weight\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2024\n\n\n\n\nTGP\n\n\n\n\n\nOwhyworks"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 47.046875,
+        "x": 115.3671875,
+        "y": 4931.3359375
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Category"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 22.1640625,
+        "x": 115.3671875,
+        "y": 5016.8828125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Year"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 30.2734375,
+        "x": 115.3671875,
+        "y": 5068.2109375
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Client"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 77.0625,
+        "x": 115.3671875,
+        "y": 5119.5390625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Identity Design"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 95,
+        "x": 10.3671875,
+        "y": 5627.640625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Moneygraphy"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 613.375,
+        "w": 202,
+        "x": 115.3671875,
+        "y": 5627.640625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Typeface | Basic Latin, Hangeul\n\n2 Styles\n\nSingle Weight\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2024\n\n\n\n\nViva Republica"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 47.046875,
+        "x": 115.3671875,
+        "y": 5628.640625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Category"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 22.1640625,
+        "x": 115.3671875,
+        "y": 5714.1875
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Year"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 15,
+        "w": 30.2734375,
+        "x": 115.3671875,
+        "y": 5765.515625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Diatype Variable\"",
+        "font-size": "11.4048px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "17.1072px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "span",
+      "text": "Client"
+    }
+  ],
+  "height": 6303,
+  "scope": "홈 첫 페이지의 표시 상태 DOM 전체. 내부 스크롤 좌표를 펼침. 슬라이드 겹침과 고정 요소는 별도 정리 필요.",
+  "url": "https://yang-jang.com/",
+  "viewport": {
+    "h": 720,
+    "w": 1280
+  }
+}

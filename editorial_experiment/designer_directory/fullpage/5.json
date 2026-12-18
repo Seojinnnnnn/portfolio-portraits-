@@ -1,0 +1,1356 @@
+{
+  "date": "2026-11-20",
+  "elements": [
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 20,
+        "w": 163.4609375,
+        "x": 24,
+        "y": 2085
+      },
+      "src": "https://manualgraphics.com/wp-content/themes/manualgraphics/images/logo.svg",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 69.7890625,
+        "x": 441.0390625,
+        "y": 2084.1015625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "18px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "projects"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 73.2421875,
+        "x": 534.828125,
+        "y": 2084.1015625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "18px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "archives"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 51.859375,
+        "x": 632.0703125,
+        "y": 2084.1015625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "18px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "About"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 65.3828125,
+        "x": 707.9296875,
+        "y": 2084.1015625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "18px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "articles"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 41.640625,
+        "x": 797.3125,
+        "y": 2084.1015625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "18px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "Jobs"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 85.0390625,
+        "x": 1073.625,
+        "y": 2084.1015625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "18px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "instagram"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 73.3359375,
+        "x": 1182.6640625,
+        "y": 2084.1015625
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "18px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "behance"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 1,
+        "w": 1,
+        "x": -1,
+        "y": -1
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "h1",
+      "text": "매뉴얼 그래픽스 | 아이덴티티 경험 디자인 에이전시"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2026/07/hive-art-fair-identity-experience-design-26-1536x892.webp",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 635.4921875,
+        "x": 24,
+        "y": 544.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "하이브 아트페어 아이덴티티 경험 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 635.4921875,
+        "x": 24,
+        "y": 586.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "HIVE ART FAIR Identity Experience Design"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 648
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2026/03/23-mulpure-identity-experience-design-1536x960.webp",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 532.6328125,
+        "x": 24,
+        "y": 1192.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "물푸레 아이덴티티 경험 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 532.6328125,
+        "x": 24,
+        "y": 1234.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "Mulpure Identity Experience Design"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 1296
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2025/08/43-soyo-hannam-identity-experience-design-1536x864.webp",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 622.5078125,
+        "x": 24,
+        "y": 1840.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "소요한남 아이덴티티 경험 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 622.5078125,
+        "x": 24,
+        "y": 1882.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "soyo-hannam Identity Experience Design"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 1944
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2026/02/Imaginus_PF_01-1536x1024.jpg",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 546.1171875,
+        "x": 24,
+        "y": 2488.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "이매지너스 아이덴티티 경험 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 546.1171875,
+        "x": 24,
+        "y": 2530.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "Imaginus Identity Experience Design"
+    },
+    {
+      "complete": false,
+      "kind": "video",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 2592
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2025/08/05-gs-arts-center-official-website-1.mp4",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "video",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 522.0390625,
+        "x": 24,
+        "y": 3136.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "GS아트센터 공식 웹사이트"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 522.0390625,
+        "x": 24,
+        "y": 3178.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "GS ARTS CENTER Official Website"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 3240
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2025/07/01-upperhouse-identity-experience-design-1536x864.webp",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 592.796875,
+        "x": 24,
+        "y": 3784.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "어퍼하우스 아이덴티티 경험 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 592.796875,
+        "x": 24,
+        "y": 3826.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "Upperhouse Identity Experience Design"
+    },
+    {
+      "complete": false,
+      "kind": "video",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 3888
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2025/07/gs-art-center-identity-experience-design.mp4",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "video",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 685.203125,
+        "x": 24,
+        "y": 4432.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "GS아트센터 아이덴티티 경험 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 685.203125,
+        "x": 24,
+        "y": 4474.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "GS ARTS CENTER Identity Experience Design"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 4536
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2021/07/20-eterno-cheongdam-identity-experience-design-1536x1024.webp",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 509.390625,
+        "x": 24,
+        "y": 5080.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "에테르노 아이덴티티 경험 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 509.390625,
+        "x": 24,
+        "y": 5122.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "eterno identity experience design"
+    },
+    {
+      "complete": false,
+      "kind": "video",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 5184
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2025/07/GAF_PF_08_2560.mp4",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "video",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 822.5546875,
+        "x": 24,
+        "y": 5728.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "2024 화랑미술제 아이덴티티 경험 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 822.5546875,
+        "x": 24,
+        "y": 5770.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "GALLERIES ART FAIR 2024 Identity Experience Design"
+    },
+    {
+      "complete": false,
+      "kind": "video",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 5832
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2025/07/wrtn-official-website.mp4",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "video",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 580.6015625,
+        "x": 24,
+        "y": 6376.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "뤼튼 테크놀로지스 공식 웹사이트"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 580.6015625,
+        "x": 24,
+        "y": 6418.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "Wrtn TECHNOLOGIES Official Website"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 6480
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2025/07/02-aliveus-identity-experience-design-1536x863.webp",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 545.9140625,
+        "x": 24,
+        "y": 7024.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "얼라이브어스 아이덴티티 경험 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 545.9140625,
+        "x": 24,
+        "y": 7066.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "ALIVEUS Identity Experience Design"
+    },
+    {
+      "complete": false,
+      "kind": "video",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 7128
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2025/07/art-busan-2024-fair-identity-experience-design.mp4",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "video",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 736.3515625,
+        "x": 24,
+        "y": 7672.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "아트부산 2024 페어 아이덴티티 경험 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 736.3515625,
+        "x": 24,
+        "y": 7714.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "ARTBUSAN 2024 Fair Identity Experience Design"
+    },
+    {
+      "complete": false,
+      "kind": "video",
+      "rect": {
+        "h": 648,
+        "w": 1280,
+        "x": 0,
+        "y": 7776
+      },
+      "src": "https://manualgraphics.com/wp-content/uploads/2025/07/tov-identity-experience-design.mp4",
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "28.8px",
+        "object-fit": "cover",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "video",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 83.1875,
+        "w": 473.7109375,
+        "x": 24,
+        "y": 8320.8125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "figcaption",
+      "text": "토브 아이덴티티 경험 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41.59375,
+        "w": 473.7109375,
+        "x": 24,
+        "y": 8362.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "32px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "41.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "em",
+      "text": "TOV Identity Experience Design"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 20,
+        "w": 20,
+        "x": 24,
+        "y": 8450.796875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Material Symbols Outlined\"",
+        "font-size": "20px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "20px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "mark_email_unread"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 25.59375,
+        "w": 225.8046875,
+        "x": 52,
+        "y": 8448
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "25.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "manual@manualgraphics.com"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 25.59375,
+        "w": 446.6796875,
+        "x": 430.8515625,
+        "y": 8448
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "25.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "p",
+      "text": "© Manual Graphics, operated by E&D Inc. All rights reserved."
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 25.59375,
+        "w": 197.4296875,
+        "x": 1030.5703125,
+        "y": 8448
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "25.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "서울시 종로구 자하문로 60, 4층"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 20,
+        "w": 20,
+        "x": 1236,
+        "y": 8450.796875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Material Symbols Outlined\"",
+        "font-size": "20px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "20px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "tour"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 32,
+        "w": 352,
+        "x": 464,
+        "y": 8641.1640625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "20px",
+        "font-weight": "600",
+        "letter-spacing": "-0.18px",
+        "line-height": "32px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "h5",
+      "text": "문의하기"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 51.1875,
+        "w": 352,
+        "x": 464,
+        "y": 8673.1640625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "indivisible, \"Pyeojin Gothic\", pretendard, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans KR\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "500",
+        "letter-spacing": "-0.18px",
+        "line-height": "25.6px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "p",
+      "text": "간단한 질문부터 자세한 문의까지, 무엇이든 편하게 남겨주세요."
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 32,
+        "w": 32,
+        "x": 464,
+        "y": 8813.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Material Symbols Outlined\"",
+        "font-size": "32px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "32px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "concierge"
+    }
+  ],
+  "height": 9014,
+  "scope": "홈 첫 페이지의 표시 상태 DOM 전체. 내부 스크롤 좌표를 펼침. 슬라이드 겹침과 고정 요소는 별도 정리 필요.",
+  "url": "https://manualgraphics.com/",
+  "viewport": {
+    "h": 720,
+    "w": 1280
+  }
+}

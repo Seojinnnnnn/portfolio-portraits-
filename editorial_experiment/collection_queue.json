@@ -1,0 +1,938 @@
+[
+  {
+    "id": "G46-001",
+    "name": "강과 돌",
+    "url": "https://www.riverandrock.kr/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-002",
+    "name": "강문식",
+    "url": "http://moonsickgang.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-003",
+    "name": "개개인",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-004",
+    "name": "개미그래픽스",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-006",
+    "name": "구김종이",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-007",
+    "name": "규호초이",
+    "url": "https://www.guhochoi.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-008",
+    "name": "그라피코스",
+    "url": "https://graphikoslab.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-009",
+    "name": "그래피카",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-010",
+    "name": "그래픽하",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-011",
+    "name": ",그리고 난",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-012",
+    "name": "글리치 팩토리",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-013",
+    "name": "기조측면",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-015",
+    "name": "김다은",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-016",
+    "name": "김리원",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-017",
+    "name": "김새롬",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-018",
+    "name": "김서희",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-019",
+    "name": "김영삼",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-020",
+    "name": "김영선",
+    "url": "https://kimyoungsun.cargo.site/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-021",
+    "name": "김종완",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-023",
+    "name": "나이스프레스",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-024",
+    "name": "나인픽스튜디오",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-025",
+    "name": "노네임프레스",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-026",
+    "name": "더블디",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-027",
+    "name": "더블유에이치.001",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-028",
+    "name": "더스트",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-029",
+    "name": "데저트팜",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-030",
+    "name": "덱스",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-031",
+    "name": "돈워리베이비",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-032",
+    "name": "둘셋",
+    "url": "https://www.twothree.kr/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-034",
+    "name": "디자인 유니드",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-035",
+    "name": "러브 이즈 에브리띵",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-036",
+    "name": "로그",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-037",
+    "name": "리모트",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-039",
+    "name": "리피",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-040",
+    "name": "마이케이씨",
+    "url": "https://www.mykc.kr/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-041",
+    "name": "마카다미아 오!",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-043",
+    "name": "메이저 마이너리티",
+    "url": "https://majorminority.org/",
+    "status": "후보·동일성 확인 필요"
+  },
+  {
+    "id": "G46-044",
+    "name": "모맷서울",
+    "url": "https://momatseoul.wixsite.com/momatseoul",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-045",
+    "name": "모어히트댄라이트(MHTL)",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-046",
+    "name": "모조산업",
+    "url": "https://mojoind.cargo.site/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-047",
+    "name": "문구사",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-048",
+    "name": "물질과 비물질",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-049",
+    "name": "미정",
+    "url": "https://untitledjeong.kr/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-050",
+    "name": "바톤",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-051",
+    "name": "박연미",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-052",
+    "name": "박유선",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-053",
+    "name": "박진한",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-054",
+    "name": "박진현",
+    "url": "https://parkjinhyun.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-055",
+    "name": "박채희와 한만오",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-058",
+    "name": "보이어",
+    "url": "https://bowyer.kr/",
+    "status": "주소 확보·화면 확인 필요"
+  },
+  {
+    "id": "G46-059",
+    "name": "북극섬",
+    "url": "",
+    "status": "관련 개인 사이트 확인"
+  },
+  {
+    "id": "G46-060",
+    "name": "불도저",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-061",
+    "name": "빠른손",
+    "url": "https://bbareunson.com/",
+    "status": "주소 확보·화면 확인 필요"
+  },
+  {
+    "id": "G46-063",
+    "name": "산책자 서브서비스",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-064",
+    "name": "선데이",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-065",
+    "name": "슈퍼샐러드스터프",
+    "url": "https://supersaladstuff.com/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-066",
+    "name": "스투키 스튜디오",
+    "url": "https://stuckyi.studio/",
+    "status": "주소 확보·화면 확인 필요"
+  },
+  {
+    "id": "G46-067",
+    "name": "스튜디오 고민",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-068",
+    "name": "스튜디오 공원",
+    "url": "https://studiogongwon.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-069",
+    "name": "스튜디오 데스크",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-070",
+    "name": "스튜디오 롱",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-071",
+    "name": "스튜디오 브릭",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-072",
+    "name": "스튜디오 빵승",
+    "url": "https://ppangseung.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-073",
+    "name": "스튜디오숲",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-074",
+    "name": "스튜디오 오드하이픈",
+    "url": "https://odd-hyphen.com/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-075",
+    "name": "스튜디오 유연한",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-076",
+    "name": "스튜디오 킨조",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-077",
+    "name": "스튜디오 프레자일",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-078",
+    "name": "스튜디오 하프-보틀",
+    "url": "https://half-bottle.studio/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-079",
+    "name": "스튜디오 한글",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-080",
+    "name": "스튜디오 호랑이",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-081",
+    "name": "스튜디오 힉",
+    "url": "https://hxx.kr/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-082",
+    "name": "스파인 프레스",
+    "url": "https://spine-press.com/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-084",
+    "name": "시민의숲",
+    "url": "https://siminforest.com/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-085",
+    "name": "시에프시(CFC)",
+    "url": "https://contentformcontext.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-087",
+    "name": "신도시 프로덕션",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-088",
+    "name": "신상아",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-089",
+    "name": "신신",
+    "url": "https://shin-shin.kr/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-090",
+    "name": "신재재호호",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-091",
+    "name": "실기활동",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-092",
+    "name": "씨에이치에스(CHS)",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-093",
+    "name": "아이디얼",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-095",
+    "name": "어덜유스",
+    "url": "https://ardoryouth.com/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-096",
+    "name": "어센더",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-098",
+    "name": "에이에이비비(AABB)",
+    "url": "https://aabb.kr/",
+    "status": "주소 확보·화면 확인 필요"
+  },
+  {
+    "id": "G46-099",
+    "name": "에이지케이(A-G-K)",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-100",
+    "name": "에이치제이에이치(HJH)",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-101",
+    "name": "에이티(AT)",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-102",
+    "name": "에프티티지(FTTG)",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-103",
+    "name": "엠티오(MTO)",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-104",
+    "name": "예성 ENG",
+    "url": "https://yesungeng.kr/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-105",
+    "name": "오늘의잔업",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-106",
+    "name": "오늘의풍경",
+    "url": "https://sceneryoftoday.kr/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-107",
+    "name": "오디너리피플",
+    "url": "https://ordinarypeople.info/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-108",
+    "name": "오래오스튜디오",
+    "url": "https://www.oreohstudio.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-109",
+    "name": "오렌지 슬라이스 타입",
+    "url": "https://orangeslicetype.com/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-110",
+    "name": "오브 디자인 스튜디오",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-111",
+    "name": "오아시스",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-112",
+    "name": "오알 스튜디오",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-113",
+    "name": "오오에이치(O-O-H)",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-114",
+    "name": "오와이이(OYE)",
+    "url": "https://ohezin.kr/",
+    "status": "주소 확보·화면 확인 필요"
+  },
+  {
+    "id": "G46-115",
+    "name": "와이억",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-116",
+    "name": "용세라",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-117",
+    "name": "우재 스튜디오",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-118",
+    "name": "워크스",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-119",
+    "name": "위드텍스트",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-120",
+    "name": "위앤드",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-121",
+    "name": "유니리닷컴",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-122",
+    "name": "이스트 스튜디오",
+    "url": "https://www.iststudio.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-123",
+    "name": "이응셋",
+    "url": "https://threecircles.kr/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-124",
+    "name": "이일삼호",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-125",
+    "name": "이재환",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-126",
+    "name": "이정은",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-127",
+    "name": "이지희 커뮤니케이션 디자인",
+    "url": "https://lee-jihee.com/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-128",
+    "name": "이티씨.스튜디오(ETC.STUDIO)",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-129",
+    "name": "이하경",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-130",
+    "name": "인볼드",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-132",
+    "name": "저수지",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-133",
+    "name": "정해지",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-134",
+    "name": "제이미 스튜디오",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-135",
+    "name": "제인도",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-136",
+    "name": "진다솜",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-137",
+    "name": "청춘",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-138",
+    "name": "체조스튜디오",
+    "url": "https://linktr.ee/chejostudio",
+    "status": "공식 링크 모음 확인"
+  },
+  {
+    "id": "G46-139",
+    "name": "최란",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-140",
+    "name": "충근",
+    "url": "https://cgyoon.kr/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-141",
+    "name": "칩스",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-142",
+    "name": "캐빈",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-143",
+    "name": "코우너스",
+    "url": "https://www.corners.kr/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-144",
+    "name": "티사웍스",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-145",
+    "name": "틸트",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-146",
+    "name": "파이카",
+    "url": "https://www.paika.org/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-147",
+    "name": "파일드",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-148",
+    "name": "파카이파카이",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-149",
+    "name": "패브릭",
+    "url": "https://studiofabric.kr/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-150",
+    "name": "페이퍼프레스",
+    "url": "https://paperpress.kr/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-151",
+    "name": "포뮬러",
+    "url": "https://formula-studio.kr/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-152",
+    "name": "프래그",
+    "url": "https://prag-studio.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-153",
+    "name": "프레스룸",
+    "url": "https://www.press-room.kr/",
+    "status": "주소 확보·화면 확인 필요"
+  },
+  {
+    "id": "G46-154",
+    "name": "프레임빌더스",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-155",
+    "name": "프론트도어",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-156",
+    "name": "프롬 에이피티",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-157",
+    "name": "프이치",
+    "url": "https://fych.kr/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-158",
+    "name": "플락플락",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-159",
+    "name": "플랑크톤",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-160",
+    "name": "피노미나",
+    "url": "https://phenomena.work/",
+    "status": "주소 확보·화면 확인 필요"
+  },
+  {
+    "id": "G46-161",
+    "name": "하형원",
+    "url": "https://hyngwn.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-162",
+    "name": "함민주",
+    "url": "https://minjooham.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-163",
+    "name": "햇빛스튜디오",
+    "url": "https://sunnystudio.kr/",
+    "status": "관련 개인 사이트 확인"
+  },
+  {
+    "id": "G46-164",
+    "name": "허밍프레스",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-165",
+    "name": "홍박사",
+    "url": "https://hongbaksa.com/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-166",
+    "name": "활 워크스",
+    "url": "https://www.hwalworks.com/",
+    "status": "주소 확보·접속 재확인"
+  },
+  {
+    "id": "G46-167",
+    "name": "황석원",
+    "url": "https://seogwon.cargo.site/",
+    "status": "공식 사이트 확인"
+  },
+  {
+    "id": "G46-168",
+    "name": "1-2-3-4-5",
+    "url": "",
+    "status": "관련 개인 사이트 확인"
+  },
+  {
+    "id": "G46-169",
+    "name": "42엠엑스엠",
+    "url": "",
+    "status": "추가 검색 필요"
+  },
+  {
+    "id": "G46-170",
+    "name": "6699프레스",
+    "url": "https://6699press.kr/",
+    "status": "공식 사이트 확인"
+  }
+]

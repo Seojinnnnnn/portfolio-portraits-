@@ -1,0 +1,408 @@
+[
+  {
+    "id": "G46-001",
+    "name": "강과 돌",
+    "url": "https://www.riverandrock.kr/",
+    "status": "unavailable"
+  },
+  {
+    "id": "G46-002",
+    "name": "강문식",
+    "url": "http://moonsickgang.com/",
+    "status": "unavailable"
+  },
+  {
+    "id": "G46-007",
+    "name": "규호초이",
+    "url": "https://www.guhochoi.com/",
+    "status": "unavailable"
+  },
+  {
+    "id": "G46-008",
+    "name": "그라피코스",
+    "url": "https://graphikoslab.com/",
+    "status": "measured",
+    "count": 1,
+    "finalUrl": "https://graphikoslab.com/"
+  },
+  {
+    "id": "G46-032",
+    "name": "둘셋",
+    "url": "https://www.twothree.kr/",
+    "status": "unavailable"
+  },
+  {
+    "id": "G46-040",
+    "name": "마이케이씨",
+    "url": "https://www.mykc.kr/",
+    "status": "unavailable"
+  },
+  {
+    "id": "G46-043",
+    "name": "메이저 마이너리티",
+    "url": "https://majorminority.org/",
+    "status": "measured",
+    "count": 7,
+    "finalUrl": "https://majorminority.org/"
+  },
+  {
+    "id": "G46-044",
+    "name": "모맷서울",
+    "url": "https://momatseoul.wixsite.com/momatseoul",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://momatseoul.wixsite.com/momatseoul"
+  },
+  {
+    "id": "G46-046",
+    "name": "모조산업",
+    "url": "https://mojoind.cargo.site/",
+    "status": "measured",
+    "count": 6,
+    "finalUrl": "https://mojoind.cargo.site/"
+  },
+  {
+    "id": "G46-049",
+    "name": "미정",
+    "url": "https://untitledjeong.kr/",
+    "status": "measured",
+    "count": 12,
+    "finalUrl": "https://untitledjeong.kr/"
+  },
+  {
+    "id": "G46-054",
+    "name": "박진현",
+    "url": "https://parkjinhyun.com/",
+    "status": "measured",
+    "count": 11,
+    "finalUrl": "https://parkjinhyun.com/"
+  },
+  {
+    "id": "G46-058",
+    "name": "보이어",
+    "url": "https://bowyer.kr/",
+    "status": "measured",
+    "count": 6,
+    "finalUrl": "https://bowyer.kr/"
+  },
+  {
+    "id": "G46-061",
+    "name": "빠른손",
+    "url": "https://bbareunson.com/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://bbareunson.com/"
+  },
+  {
+    "id": "G46-065",
+    "name": "슈퍼샐러드스터프",
+    "url": "https://supersaladstuff.com/",
+    "status": "measured",
+    "count": 46,
+    "finalUrl": "https://supersaladstuff.com/"
+  },
+  {
+    "id": "G46-066",
+    "name": "스투키 스튜디오",
+    "url": "https://stuckyi.studio/",
+    "status": "measured",
+    "count": 1,
+    "finalUrl": "https://stuckyi.studio/works"
+  },
+  {
+    "id": "G46-068",
+    "name": "스튜디오 공원",
+    "url": "https://studiogongwon.com/",
+    "status": "measured",
+    "count": 31,
+    "finalUrl": "https://studiogongwon.com/"
+  },
+  {
+    "id": "G46-072",
+    "name": "스튜디오 빵승",
+    "url": "https://ppangseung.com/",
+    "status": "measured",
+    "count": 1,
+    "finalUrl": "https://ppangseung.com/"
+  },
+  {
+    "id": "G46-074",
+    "name": "스튜디오 오드하이픈",
+    "url": "https://odd-hyphen.com/",
+    "status": "measured",
+    "count": 30,
+    "finalUrl": "https://odd-hyphen.com/"
+  },
+  {
+    "id": "G46-078",
+    "name": "스튜디오 하프-보틀",
+    "url": "https://half-bottle.studio/",
+    "status": "measured",
+    "count": 1,
+    "finalUrl": "https://half-bottle.studio/"
+  },
+  {
+    "id": "G46-081",
+    "name": "스튜디오 힉",
+    "url": "https://hxx.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://hxx.kr/"
+  },
+  {
+    "id": "G46-082",
+    "name": "스파인 프레스",
+    "url": "https://spine-press.com/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://spine-press.com/"
+  },
+  {
+    "id": "G46-084",
+    "name": "시민의숲",
+    "url": "https://siminforest.com/",
+    "status": "measured",
+    "count": 13,
+    "finalUrl": "https://siminforest.com/"
+  },
+  {
+    "id": "G46-085",
+    "name": "시에프시(CFC)",
+    "url": "https://contentformcontext.com/",
+    "status": "measured",
+    "count": 91,
+    "finalUrl": "https://contentformcontext.com/"
+  },
+  {
+    "id": "G46-089",
+    "name": "신신",
+    "url": "https://shin-shin.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://www.shin-shin.kr/"
+  },
+  {
+    "id": "G46-095",
+    "name": "어덜유스",
+    "url": "https://ardoryouth.com/",
+    "status": "measured",
+    "count": 5,
+    "finalUrl": "https://ardoryouth.com/"
+  },
+  {
+    "id": "G46-098",
+    "name": "에이에이비비(AABB)",
+    "url": "https://aabb.kr/",
+    "status": "measured",
+    "count": 4,
+    "finalUrl": "https://aabb.kr/"
+  },
+  {
+    "id": "G46-104",
+    "name": "예성 ENG",
+    "url": "https://yesungeng.kr/",
+    "status": "measured",
+    "count": 50,
+    "finalUrl": "https://yesungeng.kr/"
+  },
+  {
+    "id": "G46-106",
+    "name": "오늘의풍경",
+    "url": "https://sceneryoftoday.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://sceneryoftoday.kr/"
+  },
+  {
+    "id": "G46-107",
+    "name": "오디너리피플",
+    "url": "https://ordinarypeople.info/",
+    "status": "measured",
+    "count": 40,
+    "finalUrl": "https://ordinarypeople.info/"
+  },
+  {
+    "id": "G46-108",
+    "name": "오래오스튜디오",
+    "url": "https://www.oreohstudio.com/",
+    "status": "unavailable"
+  },
+  {
+    "id": "G46-109",
+    "name": "오렌지 슬라이스 타입",
+    "url": "https://orangeslicetype.com/",
+    "status": "measured",
+    "count": 1,
+    "finalUrl": "https://orangeslicetype.com/"
+  },
+  {
+    "id": "G46-114",
+    "name": "오와이이(OYE)",
+    "url": "https://ohezin.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://ohezin.kr/"
+  },
+  {
+    "id": "G46-122",
+    "name": "이스트 스튜디오",
+    "url": "https://www.iststudio.com/",
+    "status": "measured",
+    "count": 2,
+    "finalUrl": "https://www.iststudio.com/"
+  },
+  {
+    "id": "G46-123",
+    "name": "이응셋",
+    "url": "https://threecircles.kr/",
+    "status": "measured",
+    "count": 31,
+    "finalUrl": "https://threecircles.kr/"
+  },
+  {
+    "id": "G46-127",
+    "name": "이지희 커뮤니케이션 디자인",
+    "url": "https://lee-jihee.com/",
+    "status": "measured",
+    "count": 6,
+    "finalUrl": "https://lee-jihee.com/"
+  },
+  {
+    "id": "G46-138",
+    "name": "체조스튜디오",
+    "url": "https://linktr.ee/chejostudio",
+    "status": "measured",
+    "count": 1,
+    "finalUrl": "https://linktr.ee/chejostudio"
+  },
+  {
+    "id": "G46-140",
+    "name": "충근",
+    "url": "https://cgyoon.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://cgyoon.kr/"
+  },
+  {
+    "id": "G46-143",
+    "name": "코우너스",
+    "url": "https://www.corners.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://www.corners.kr/"
+  },
+  {
+    "id": "G46-146",
+    "name": "파이카",
+    "url": "https://www.paika.org/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://paika.org/"
+  },
+  {
+    "id": "G46-149",
+    "name": "패브릭",
+    "url": "https://studiofabric.kr/",
+    "status": "measured",
+    "count": 2,
+    "finalUrl": "https://studiofabric.kr/"
+  },
+  {
+    "id": "G46-150",
+    "name": "페이퍼프레스",
+    "url": "https://paperpress.kr/",
+    "status": "measured",
+    "count": 134,
+    "finalUrl": "https://paperpress.kr/"
+  },
+  {
+    "id": "G46-151",
+    "name": "포뮬러",
+    "url": "https://formula-studio.kr/",
+    "status": "unavailable"
+  },
+  {
+    "id": "G46-152",
+    "name": "프래그",
+    "url": "https://prag-studio.com/",
+    "status": "unavailable"
+  },
+  {
+    "id": "G46-153",
+    "name": "프레스룸",
+    "url": "https://www.press-room.kr/",
+    "status": "measured",
+    "count": 240,
+    "finalUrl": "https://www.press-room.kr/"
+  },
+  {
+    "id": "G46-157",
+    "name": "프이치",
+    "url": "https://fych.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://fych.kr/"
+  },
+  {
+    "id": "G46-160",
+    "name": "피노미나",
+    "url": "https://phenomena.work/",
+    "status": "measured",
+    "count": 1,
+    "finalUrl": "https://phenomena.work/"
+  },
+  {
+    "id": "G46-161",
+    "name": "하형원",
+    "url": "https://hyngwn.com/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "about:blank"
+  },
+  {
+    "id": "G46-162",
+    "name": "함민주",
+    "url": "https://minjooham.com/",
+    "status": "unavailable"
+  },
+  {
+    "id": "G46-163",
+    "name": "햇빛스튜디오",
+    "url": "https://sunnystudio.kr/",
+    "status": "measured",
+    "count": 28,
+    "finalUrl": "https://sunnystudio.kr/"
+  },
+  {
+    "id": "G46-165",
+    "name": "홍박사",
+    "url": "https://hongbaksa.com/",
+    "status": "measured",
+    "count": 158,
+    "finalUrl": "https://hongbaksa.com/"
+  },
+  {
+    "id": "G46-166",
+    "name": "활 워크스",
+    "url": "https://www.hwalworks.com/",
+    "status": "measured",
+    "count": 30,
+    "finalUrl": "https://www.hwalworks.com/"
+  },
+  {
+    "id": "G46-167",
+    "name": "황석원",
+    "url": "https://seogwon.cargo.site/",
+    "status": "measured",
+    "count": 2,
+    "finalUrl": "https://seogwon.cargo.site/"
+  },
+  {
+    "id": "G46-170",
+    "name": "6699프레스",
+    "url": "https://6699press.kr/",
+    "status": "measured",
+    "count": 47,
+    "finalUrl": "https://6699press.kr/"
+  }
+]

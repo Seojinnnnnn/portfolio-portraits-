@@ -1,0 +1,3540 @@
+{
+  "date": "2026-11-20",
+  "elements": [
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 37.5,
+        "w": 226.0703125,
+        "x": 0,
+        "y": 0.75
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "EVERYDAY PRACTICE"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 97.21875,
+        "x": 10,
+        "y": 5.75
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "일상의실천"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 37.5,
+        "w": 105.6484375,
+        "x": 335.3671875,
+        "y": 0.75
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "/"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 31.421875,
+        "x": 345.3671875,
+        "y": 5.75
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "Kor"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 36.5859375,
+        "x": 394.4296875,
+        "y": 5.75
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "Eng"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 275.4140625,
+        "x": 560.3125,
+        "y": 5.75
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "hello@everyday-practice.com"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 83.703125,
+        "x": 10,
+        "y": 45
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "All Types"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 73.71875,
+        "x": 103.703125,
+        "y": 45
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 74.5078125,
+        "x": 187.421875,
+        "y": 45
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Editorial"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 77.3046875,
+        "x": 271.9296875,
+        "y": 45
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Website"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 68.453125,
+        "x": 359.234375,
+        "y": 45
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Identity"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 59.984375,
+        "x": 437.6875,
+        "y": 45
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Space"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 76.4921875,
+        "x": 507.671875,
+        "y": 45
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Practice"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 64.8671875,
+        "x": 594.1640625,
+        "y": 45
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Motion"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 53.7734375,
+        "x": 669.03125,
+        "y": 45
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Press"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 84.6015625,
+        "x": 10,
+        "y": 72.5
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Everyday"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 27.5,
+        "w": 56.578125,
+        "x": 779.1484375,
+        "y": 45.25
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "absolute",
+        "text-align": "center"
+      },
+      "tag": "button",
+      "text": "list"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 28,
+        "w": 52.3046875,
+        "x": 427.859375,
+        "y": 181.6953125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "16px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "Year"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 36.390625,
+        "w": 198.9375,
+        "x": 636.7890625,
+        "y": 178
+      },
+      "src": null,
+      "style": {
+        "display": "flex",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "1102 results"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 406.6875,
+        "w": 304.8671875,
+        "x": 10,
+        "y": 264.390625
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/11/BODY_EP_TH.gif",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 304.8671875,
+        "x": 10,
+        "y": 671.078125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "〈몸, 실험 중〉 웹사이트"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 54.453125,
+        "x": 10,
+        "y": 707.96875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Website"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 261.0546875,
+        "w": 195.9921875,
+        "x": 324.8671875,
+        "y": 410.0234375
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/11/1_YG_0_2.gif",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 56.390625,
+        "w": 195.9921875,
+        "x": 324.8671875,
+        "y": 671.078125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "와이그룹 아이덴티티 & 웹사이트"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 50.578125,
+        "x": 324.8671875,
+        "y": 728.96875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Identity"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 54.453125,
+        "x": 378.4453125,
+        "y": 728.96875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Website"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 406.484375,
+        "w": 304.8671875,
+        "x": 530.859375,
+        "y": 264.59375
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/10/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EB%85%B8%EB%9E%98%EA%B0%80_instagram_10801440px_-1-1536x2048.jpg",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 304.8671875,
+        "x": 530.859375,
+        "y": 671.078125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "후마니타스《우리의노래가》표지디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 54.8125,
+        "x": 530.859375,
+        "y": 707.96875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Editorial"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 404.1875,
+        "w": 285.5703125,
+        "x": 10,
+        "y": 791.078125
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/11/DB_EP_TH_32_50F.gif",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 285.5703125,
+        "x": 10,
+        "y": 1195.265625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "돌봄의 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 53.34375,
+        "x": 10,
+        "y": 1232.15625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 48.3828125,
+        "x": 66.34375,
+        "y": 1232.15625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Motion"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 403.8046875,
+        "w": 285.578125,
+        "x": 305.5703125,
+        "y": 791.4609375
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/10/CODEPittiFragranze_motion_1684x2384-ezgif.com-video-to-gif-converter.gif",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 285.578125,
+        "x": 305.5703125,
+        "y": 1195.265625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "CODE KOREA @ Pitti Fragranze"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 53.34375,
+        "x": 305.5703125,
+        "y": 1232.15625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 48.3828125,
+        "x": 361.9140625,
+        "y": 1232.15625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Motion"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 312.765625,
+        "w": 234.578125,
+        "x": 601.1484375,
+        "y": 882.5
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/10/%ED%8F%89%ED%83%9D%EC%95%84%ED%8A%B8%EC%84%BC%ED%84%B0-%EA%B3%B5%EC%97%B0%EA%B8%B0%ED%9A%8D%EC%8B%9C%EB%A6%AC%EC%A6%88_%EC%97%85%EB%A1%9C%EB%93%9C_9.jpg",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 234.578125,
+        "x": 601.1484375,
+        "y": 1195.265625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "평택아트센터공연기획시리즈"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 53.34375,
+        "x": 601.1484375,
+        "y": 1232.15625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 50.578125,
+        "x": 657.4921875,
+        "y": 1232.15625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Identity"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 48.3828125,
+        "x": 711.0703125,
+        "y": 1232.15625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Motion"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 465.953125,
+        "w": 323.4765625,
+        "x": 10,
+        "y": 1505.640625
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/10/1_poster-1.gif",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 323.4765625,
+        "x": 10,
+        "y": 1971.59375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "2026 대한민국 미술축제"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 53.34375,
+        "x": 10,
+        "y": 2008.484375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 48.3828125,
+        "x": 66.34375,
+        "y": 2008.484375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Motion"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 656.328125,
+        "w": 492.25,
+        "x": 343.4765625,
+        "y": 1315.265625
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/10/1_LSM10flavor-ezgif.com-speed.gif",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 492.25,
+        "x": 343.4765625,
+        "y": 1971.59375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "라네즈 서울 플래그십 스토어 비스포크 서비스 모션그래픽"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 53.34375,
+        "x": 343.4765625,
+        "y": 2008.484375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 48.3828125,
+        "x": 399.8203125,
+        "y": 2008.484375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Motion"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 406.484375,
+        "w": 304.8671875,
+        "x": 10,
+        "y": 2130.3125
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/10/upload_4_LaneigeSeoul-ezgif.com-optimize.gif",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 304.8671875,
+        "x": 10,
+        "y": 2536.796875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "라네즈 서울 플래그십 스토어 모션 그래픽"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 53.34375,
+        "x": 10,
+        "y": 2573.6875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 48.3828125,
+        "x": 66.34375,
+        "y": 2573.6875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Motion"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 354.4140625,
+        "w": 250.4296875,
+        "x": 324.8671875,
+        "y": 2182.3828125
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/10/KLF_TH_32_30F.gif",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 250.4296875,
+        "x": 324.8671875,
+        "y": 2536.796875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "2026 대한민국 문학축제"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 53.34375,
+        "x": 324.8671875,
+        "y": 2573.6875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 48.3828125,
+        "x": 381.2109375,
+        "y": 2573.6875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Motion"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 445.203125,
+        "w": 250.4296875,
+        "x": 585.296875,
+        "y": 2091.59375
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/10/Post_C_Lab-9.016-scaled.jpg",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 56.390625,
+        "w": 250.4296875,
+        "x": 585.296875,
+        "y": 2536.796875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "*c-lab 9.0 <미술관/실험실 MUSEUM/LABORATORY>"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 54.8125,
+        "x": 585.296875,
+        "y": 2594.6875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Editorial"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 490.5,
+        "w": 367.875,
+        "x": 10,
+        "y": 2800.3203125
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/09/minumsa_01_5.gif",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 367.875,
+        "x": 10,
+        "y": 3290.8203125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "민음사 2026 서울국제도서전 모바일 카탈로그"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 54.453125,
+        "x": 10,
+        "y": 3327.7109375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Website"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 634.0234375,
+        "w": 447.8515625,
+        "x": 387.875,
+        "y": 2656.796875
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/09/code-korea-summer-web.gif",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 447.8515625,
+        "x": 387.875,
+        "y": 3290.8203125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "CODE KOREA at Pitti Uomo 110"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 53.34375,
+        "x": 387.875,
+        "y": 3327.7109375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 50.578125,
+        "x": 444.21875,
+        "y": 3327.7109375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Identity"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 48.3828125,
+        "x": 497.796875,
+        "y": 3327.7109375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Motion"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 45.390625,
+        "x": 549.1796875,
+        "y": 3327.7109375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Space"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 641.1640625,
+        "w": 453.1796875,
+        "x": 10,
+        "y": 3410.8203125
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/09/SBP__motion__06164.38.44-ezgif.com-video-to-gif-converter-1.gif",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 453.1796875,
+        "x": 10,
+        "y": 4051.984375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "2026 서울식물원 기획전 《다정한 균형: 서로를 비추는》"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 54.8125,
+        "x": 10,
+        "y": 4088.875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Editorial"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 53.34375,
+        "x": 67.8125,
+        "y": 4088.875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 48.3828125,
+        "x": 124.15625,
+        "y": 4088.875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Motion"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 45.390625,
+        "x": 175.5390625,
+        "y": 4088.875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Space"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 483.390625,
+        "w": 362.546875,
+        "x": 473.1796875,
+        "y": 3568.59375
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/09/%EC%8D%B8%EB%84%A4%EC%9D%BC-1536x2048.jpg",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 362.546875,
+        "x": 473.1796875,
+        "y": 4051.984375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "2025 서울식물원 기획전 도록"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 54.8125,
+        "x": 473.1796875,
+        "y": 4088.875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Editorial"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 53.34375,
+        "x": 530.9921875,
+        "y": 4088.875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 611.171875,
+        "w": 453.1796875,
+        "x": 10,
+        "y": 4171.984375
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/08/C_Post2-1.png",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 453.1796875,
+        "x": 10,
+        "y": 4783.15625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "《불연속의 접점들》 도록"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 54.8125,
+        "x": 10,
+        "y": 4820.046875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Editorial"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 513.125,
+        "w": 362.546875,
+        "x": 473.1796875,
+        "y": 4270.03125
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/08/Kkotgil_001-1.jpg",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 362.546875,
+        "x": 473.1796875,
+        "y": 4783.15625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "꽃길 포스터"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 53.34375,
+        "x": 473.1796875,
+        "y": 4820.046875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 346.296875,
+        "w": 277.0390625,
+        "x": 10,
+        "y": 5275.109375
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/07/suum_01_1.gif",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 277.0390625,
+        "x": 10,
+        "y": 5621.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "숨 프로젝트 웹사이트"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 54.453125,
+        "x": 10,
+        "y": 5658.296875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Website"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 718.25,
+        "w": 538.6875,
+        "x": 297.0390625,
+        "y": 4903.15625
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/07/SoM_Post-1536x2048.jpg",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 538.6875,
+        "x": 297.0390625,
+        "y": 5621.40625
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "《봄의 선언》 도록"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 54.8125,
+        "x": 297.0390625,
+        "y": 5658.296875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Editorial"
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 392.7890625,
+        "w": 294.59375,
+        "x": 10,
+        "y": 5741.40625
+      },
+      "src": "https://everyday-practice.com/wp-content/uploads/2026/07/ART-BUSAN-2-1536x2048.jpg",
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 35.390625,
+        "w": 294.59375,
+        "x": 10,
+        "y": 6134.1953125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "아트부산2026 도록"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 54.8125,
+        "x": 10,
+        "y": 6171.0859375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Editorial"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 17.296875,
+        "w": 53.34375,
+        "x": 67.8125,
+        "y": 6171.0859375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "11.5px",
+        "font-weight": "500",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Graphic"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 19.59375,
+        "x": 10,
+        "y": 6259.1953125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "1"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 23.5,
+        "x": 33.59375,
+        "y": 6259.1953125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "2"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 23.515625,
+        "x": 61.09375,
+        "y": 6259.1953125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "3"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 24.21875,
+        "x": 88.609375,
+        "y": 6259.1953125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "4"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 23.8828125,
+        "x": 116.828125,
+        "y": 6259.1953125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "5"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 23.9453125,
+        "x": 144.7109375,
+        "y": 6259.1953125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "6"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 24.8125,
+        "x": 172.65625,
+        "y": 6259.1953125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "…"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 33.4375,
+        "x": 201.46875,
+        "y": 6259.1953125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "56"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 19.84375,
+        "x": 238.90625,
+        "y": 6259.1953125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "〉"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 37.5,
+        "w": 74.015625,
+        "x": 1063.6328125,
+        "y": 0.75
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "Contact"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 37.5,
+        "w": 58.2109375,
+        "x": 1147.6484375,
+        "y": 0.75
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "Profile"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 37.5,
+        "w": 54.140625,
+        "x": 1215.859375,
+        "y": 0.75
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "Client"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 172.484375,
+        "w": 402.3515625,
+        "x": 867.6484375,
+        "y": 50
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "17.6px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "24.64px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "h3",
+      "text": "일상의실천은 권준호, 김경철, 김어진이 운영하는 그래픽디자인 스튜디오입니다.\n일상의실천은 오늘날 우리가 살아가는 현실에서 디자인이 어떤 역할을 해야 하며, 또한 무엇을 할 수 있는가를 고민하는 소규모 공동체입니다. 그래픽디자인을 기반으로 하고 있지만, 평면 작업에만 머무르지 않는 다양한 디자인의 방법론을 탐구하고 있습니다."
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 24,
+        "w": 100,
+        "x": 867.6484375,
+        "y": 232.484375
+      },
+      "src": null,
+      "style": {
+        "display": "table-cell",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "24px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "td",
+      "text": "address."
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 24,
+        "w": 302.3515625,
+        "x": 967.6484375,
+        "y": 232.484375
+      },
+      "src": null,
+      "style": {
+        "display": "table-cell",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "24px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "td",
+      "text": "서울시 마포구 월드컵북로6길 30 신원빌딩 4층"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 24,
+        "w": 100,
+        "x": 867.6484375,
+        "y": 256.484375
+      },
+      "src": null,
+      "style": {
+        "display": "table-cell",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "24px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "td",
+      "text": "email."
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 206.59375,
+        "x": 967.6484375,
+        "y": 257.984375
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "24px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "hello@everyday-practice.com"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 24,
+        "w": 100,
+        "x": 867.6484375,
+        "y": 280.484375
+      },
+      "src": null,
+      "style": {
+        "display": "table-cell",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "24px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "td",
+      "text": "tel."
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 98.0546875,
+        "x": 967.6484375,
+        "y": 281.984375
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "24px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "02.6352.7407"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 24,
+        "w": 100,
+        "x": 867.6484375,
+        "y": 304.484375
+      },
+      "src": null,
+      "style": {
+        "display": "table-cell",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "24px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "td",
+      "text": "instagram."
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 21,
+        "w": 70.65625,
+        "x": 967.6484375,
+        "y": 305.984375
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "24px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "a",
+      "text": "@hello_ep"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 23.46875,
+        "w": 402.3515625,
+        "x": 867.6484375,
+        "y": 442.484375
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "21.3333px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "23.4667px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "h2",
+      "text": "프로젝트 문의"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 75.21875,
+        "x": 867.6484375,
+        "y": 499.453125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "프로젝트 제목"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 75.21875,
+        "x": 867.6484375,
+        "y": 594.453125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "프로젝트 내용"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 23,
+        "w": 402.3515625,
+        "x": 867.6484375,
+        "y": 777.953125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "프로젝트에 대해 최대한 상세한 설명을 작성해주세요."
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 63.234375,
+        "x": 867.6484375,
+        "y": 823.453125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "담당자 이름"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 23.9765625,
+        "x": 867.6484375,
+        "y": 918.453125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "소속"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 63.234375,
+        "x": 867.6484375,
+        "y": 1013.453125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "이메일 주소"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 47.953125,
+        "x": 867.6484375,
+        "y": 1108.453125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "전화번호"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 75.21875,
+        "x": 867.6484375,
+        "y": 1203.453125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "웹사이트 주소"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 23,
+        "w": 402.3515625,
+        "x": 867.6484375,
+        "y": 1275.953125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "없을 경우 공란으로 비워두세요"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 79.21875,
+        "x": 867.6484375,
+        "y": 1318.953125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "legend",
+      "text": "프로젝트 종류"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 26.1875,
+        "w": 98.3984375,
+        "x": 868.6484375,
+        "y": 1346.953125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "그래픽 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 26.1875,
+        "w": 126.0625,
+        "x": 971.046875,
+        "y": 1346.953125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "아이덴티티 디자인"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 26.1875,
+        "w": 161.3125,
+        "x": 1101.109375,
+        "y": 1346.953125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "웹사이트 디자인 및 개발"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 26.1875,
+        "w": 53.1015625,
+        "x": 868.6484375,
+        "y": 1377.140625
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "출판물"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 26.1875,
+        "w": 39.265625,
+        "x": 925.75,
+        "y": 1377.140625
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "기타"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 23,
+        "w": 402.3515625,
+        "x": 867.6484375,
+        "y": 1409.328125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "중복선택 가능"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 75.21875,
+        "x": 867.6484375,
+        "y": 1454.828125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "프로젝트 일정"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 23,
+        "w": 402.3515625,
+        "x": 867.6484375,
+        "y": 1527.328125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "프로젝트 마감 기한을 적어주세요."
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 103.1953125,
+        "x": 867.6484375,
+        "y": 1570.328125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "legend",
+      "text": "프로젝트 예산범위"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 26.1875,
+        "w": 101.4921875,
+        "x": 868.6484375,
+        "y": 1598.328125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "500만원 이하"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 26.1875,
+        "w": 101.4921875,
+        "x": 974.140625,
+        "y": 1598.328125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "500만원 이상"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 26.1875,
+        "w": 110.515625,
+        "x": 1079.6328125,
+        "y": 1598.328125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "1,000만원 이상"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 26.1875,
+        "w": 114.421875,
+        "x": 868.6484375,
+        "y": 1628.515625
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "2,000만원 이상"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 26.1875,
+        "w": 114.484375,
+        "x": 987.0703125,
+        "y": 1628.515625
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "5,000만원 이상"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 26.1875,
+        "w": 39.265625,
+        "x": 1105.5546875,
+        "y": 1628.515625
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "기타"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 250.2265625,
+        "x": 867.6484375,
+        "y": 1683.203125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "label",
+      "text": "기획안, 과업지시서, 레퍼런스 등 참고자료 첨부"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 72.6953125,
+        "x": 869.6484375,
+        "y": 1716.203125
+      },
+      "src": null,
+      "style": {
+        "display": "inline-block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "center"
+      },
+      "tag": "button",
+      "text": "Select files"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 18,
+        "w": 202.0546875,
+        "x": 954.34375,
+        "y": 1716.203125
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "span",
+      "text": "Max. file size: 10 MB, Max. files: 5."
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 41,
+        "w": 402.3515625,
+        "x": 867.6484375,
+        "y": 1752.703125
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"EP Sans\", \"EP Gothic\", system-ui, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "13.8667px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "normal",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "start"
+      },
+      "tag": "div",
+      "text": "10Mb 이상인 파일은 메일로 보내주세요.\nhello@everyday-practice.com"
+    }
+  ],
+  "height": 6280.1953125,
+  "scope": "홈 첫 페이지의 표시 상태 DOM 전체. 내부 스크롤 좌표를 펼침. 슬라이드 겹침과 고정 요소는 별도 정리 필요.",
+  "url": "https://everyday-practice.com/",
+  "viewport": {
+    "h": 720,
+    "w": 1280
+  }
+}

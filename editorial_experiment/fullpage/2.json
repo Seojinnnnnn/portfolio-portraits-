@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-20",
+  "elements": [
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 720.5,
+        "w": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "src": "https://freight.cargo.site/w/1500/i/R3204161372501269932922263416113/_101.jpg",
+      "style": {
+        "display": "block",
+        "font-family": "-apple-system, \"system-ui\", Inter, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "14.5px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "23.925px",
+        "object-fit": "cover",
+        "position": "absolute",
+        "text-align": "center"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 720.5,
+        "w": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "src": "https://freight.cargo.site/w/1500/i/R3204161372593503653290811174193/DSC03674web.jpg",
+      "style": {
+        "display": "block",
+        "font-family": "-apple-system, \"system-ui\", Inter, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "14.5px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "23.925px",
+        "object-fit": "cover",
+        "position": "absolute",
+        "text-align": "center"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": true,
+      "kind": "img",
+      "rect": {
+        "h": 720.5,
+        "w": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "src": "https://freight.cargo.site/w/1500/i/I3204161372575056909217101622577/DSC03504.jpg",
+      "style": {
+        "display": "block",
+        "font-family": "-apple-system, \"system-ui\", Inter, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Open Sans\", \"Helvetica Neue\", sans-serif",
+        "font-size": "14.5px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "23.925px",
+        "object-fit": "cover",
+        "position": "absolute",
+        "text-align": "center"
+      },
+      "tag": "img",
+      "text": ""
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 20.40625,
+        "w": 525,
+        "x": 10.3671875,
+        "y": 10.3671875
+      },
+      "src": null,
+      "style": {
+        "display": "block",
+        "font-family": "\"Helvetica Neue\", Helvetica, sans-serif, \"Helvetica Neue Regular\"",
+        "font-size": "16.3296px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "20.412px",
+        "object-fit": "fill",
+        "position": "relative",
+        "text-align": "left"
+      },
+      "tag": "column-unit",
+      "text": "Dokho Shin"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 19,
+        "w": 27.5078125,
+        "x": 108.6640625,
+        "y": 10.8671875
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Helvetica Neue\", Helvetica, sans-serif, \"Helvetica Neue Regular\"",
+        "font-size": "16.3296px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "20.412px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "left"
+      },
+      "tag": "a",
+      "text": "Info"
+    },
+    {
+      "complete": false,
+      "kind": null,
+      "rect": {
+        "h": 19,
+        "w": 147.6015625,
+        "x": 1122.03125,
+        "y": 10.8671875
+      },
+      "src": null,
+      "style": {
+        "display": "inline",
+        "font-family": "\"Helvetica Neue\", Helvetica, sans-serif, \"Helvetica Neue Regular\"",
+        "font-size": "16.3296px",
+        "font-weight": "400",
+        "letter-spacing": "normal",
+        "line-height": "20.412px",
+        "object-fit": "fill",
+        "position": "static",
+        "text-align": "right"
+      },
+      "tag": "a",
+      "text": "Archive 2010—2025"
+    }
+  ],
+  "height": 720.5,
+  "scope": "홈 첫 페이지의 표시 상태 DOM 전체. 내부 스크롤 좌표를 펼침. 슬라이드 겹침과 고정 요소는 별도 정리 필요.",
+  "url": "https://shindokho.kr/",
+  "viewport": {
+    "h": 720,
+    "w": 1280
+  }
+}

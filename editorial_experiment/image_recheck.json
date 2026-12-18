@@ -1,0 +1,209 @@
+[
+  {
+    "id": "G46-001",
+    "name": "강과 돌",
+    "url": "https://www.riverandrock.kr/",
+    "status": "unavailable",
+    "error": "접속 또는 측정 실패"
+  },
+  {
+    "id": "G46-002",
+    "name": "강문식",
+    "url": "http://moonsickgang.com/",
+    "status": "unavailable",
+    "error": "접속 또는 측정 실패"
+  },
+  {
+    "id": "G46-007",
+    "name": "규호초이",
+    "url": "https://www.guhochoi.com/",
+    "status": "unavailable",
+    "error": "접속 또는 측정 실패"
+  },
+  {
+    "id": "G46-032",
+    "name": "둘셋",
+    "url": "https://www.twothree.kr/",
+    "status": "unavailable",
+    "error": "접속 또는 측정 실패"
+  },
+  {
+    "id": "G46-040",
+    "name": "마이케이씨",
+    "url": "https://www.mykc.kr/",
+    "status": "unavailable",
+    "error": "접속 또는 측정 실패"
+  },
+  {
+    "id": "G46-044",
+    "name": "모맷서울",
+    "url": "https://momatseoul.wixsite.com/momatseoul",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://momatseoul.wixsite.com/momatseoul",
+    "title": "MOMAT SEOUL - MOMENT MATTERS",
+    "images": 0,
+    "backgrounds": 0,
+    "slides": 0
+  },
+  {
+    "id": "G46-061",
+    "name": "빠른손",
+    "url": "https://bbareunson.com/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://bbareunson.com/",
+    "title": "Studio Bbareunson ✍",
+    "images": 0,
+    "backgrounds": 2,
+    "slides": 0
+  },
+  {
+    "id": "G46-081",
+    "name": "스튜디오 힉",
+    "url": "https://hxx.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://hxx.kr/",
+    "title": "Studio Hik 스튜디오 힉",
+    "images": 0,
+    "backgrounds": 1,
+    "slides": 0
+  },
+  {
+    "id": "G46-082",
+    "name": "스파인 프레스",
+    "url": "https://spine-press.com/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://spine-press.com/",
+    "title": "SPINE PRESS",
+    "images": 0,
+    "backgrounds": 0,
+    "slides": 0
+  },
+  {
+    "id": "G46-089",
+    "name": "신신",
+    "url": "https://shin-shin.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://www.shin-shin.kr/",
+    "title": "SHIN SHIN",
+    "images": 0,
+    "backgrounds": 2,
+    "slides": 1
+  },
+  {
+    "id": "G46-106",
+    "name": "오늘의풍경",
+    "url": "https://sceneryoftoday.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://sceneryoftoday.kr/",
+    "title": "오늘의풍경 Scenery of Today | 함께 변화를 만드는 크리에이티브 스튜디오",
+    "images": 1,
+    "backgrounds": 1,
+    "slides": 0
+  },
+  {
+    "id": "G46-108",
+    "name": "오래오스튜디오",
+    "url": "https://www.oreohstudio.com/",
+    "status": "unavailable",
+    "error": "접속 또는 측정 실패"
+  },
+  {
+    "id": "G46-114",
+    "name": "오와이이(OYE)",
+    "url": "https://ohezin.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://ohezin.kr/",
+    "title": "오혜진 Hezin O",
+    "images": 0,
+    "backgrounds": 0,
+    "slides": 0
+  },
+  {
+    "id": "G46-140",
+    "name": "충근",
+    "url": "https://cgyoon.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://cgyoon.kr/",
+    "title": "윤충근 Choonggeun Yoon",
+    "images": 0,
+    "backgrounds": 0,
+    "slides": 0
+  },
+  {
+    "id": "G46-143",
+    "name": "코우너스",
+    "url": "https://www.corners.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://www.corners.kr/",
+    "title": "Corners",
+    "images": 0,
+    "backgrounds": 0,
+    "slides": 0
+  },
+  {
+    "id": "G46-146",
+    "name": "파이카",
+    "url": "https://www.paika.org/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://paika.org/",
+    "title": "파이카 paika",
+    "images": 0,
+    "backgrounds": 1,
+    "slides": 0
+  },
+  {
+    "id": "G46-151",
+    "name": "포뮬러",
+    "url": "https://formula-studio.kr/",
+    "status": "unavailable",
+    "error": "접속 또는 측정 실패"
+  },
+  {
+    "id": "G46-152",
+    "name": "프래그",
+    "url": "https://prag-studio.com/",
+    "status": "unavailable",
+    "error": "접속 또는 측정 실패"
+  },
+  {
+    "id": "G46-157",
+    "name": "프이치",
+    "url": "https://fych.kr/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://fych.kr/",
+    "title": "Studio FYCH",
+    "images": 0,
+    "backgrounds": 0,
+    "slides": 0
+  },
+  {
+    "id": "G46-161",
+    "name": "하형원",
+    "url": "https://hyngwn.com/",
+    "status": "no-image",
+    "count": 0,
+    "finalUrl": "https://www.hyngwn.com/",
+    "title": "中国·太阳集团城(古天乐)有限公司|官方网站",
+    "images": 0,
+    "backgrounds": 0,
+    "slides": 0
+  },
+  {
+    "id": "G46-162",
+    "name": "함민주",
+    "url": "https://minjooham.com/",
+    "status": "unavailable",
+    "error": "접속 또는 측정 실패"
+  }
+]
