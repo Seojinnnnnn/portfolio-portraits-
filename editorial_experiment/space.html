@@ -70,6 +70,15 @@ body.has-focus #category-key{display:none}
 .taste-navigation button:disabled{opacity:.45;cursor:default}
 #taste-reset{margin-bottom:8px;font:inherit;font-size:12px}
 #taste-reset:disabled{opacity:.45;cursor:default}
+#taste-capture{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px;font-size:13px}
+#taste-capture input{max-width:150px;padding:4px;background:#000;color:#fff;border:1px solid #777}
+#taste-capture a{border:1px solid #aaa;padding:4px 8px;text-decoration:none}
+#capture-status{flex-basis:100%;margin:0;color:#bbb}
+#capture-status:empty{display:none}
+header button,.taste-navigation button,#taste-reset,#taste-capture button,#taste-capture a{
+ border-radius:999px;padding:5px 12px;line-height:1.2
+}
+header :is(#plus,#minus){width:28px;height:28px;padding:0}
 #taste-status{font-size:13px;color:#bbb;margin:0 0 10px}
 #taste-results{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,195px),1fr));gap:20px 14px}
 .taste-result{display:grid;grid-template-rows:auto auto 1fr;align-content:start;min-width:0;gap:8px;text-align:left;border:0;border-bottom:1px solid #333;padding:0 0 12px;font:inherit}
@@ -117,6 +126,12 @@ body.has-focus #category-key{display:none}
   <section id="taste-results-section" aria-labelledby="taste-results-heading" hidden>
    <h2 id="taste-results-heading" tabindex="-1">취향과 어울리는 스튜디오</h2>
    <p id="taste-status" role="status"></p>
+   <form id="taste-capture">
+    <label>이름 또는 별명 <input name="participant" required maxlength="40" autocomplete="nickname"></label>
+    <button type="submit">캡처 저장</button>
+    <a href="https://drive.google.com/drive/folders/1SSnSVICOKMRNwFUR1WQcHlaa6vEtdqBt?usp=sharing" target="_blank" rel="noopener">Drive로 이동</a>
+    <p id="capture-status" role="status"></p>
+   </form>
    <div id="taste-results"></div>
   </section>
  </div>
@@ -1026,6 +1041,64 @@ function updateTasteResults(){
   };
  }
 }
+const captureForm=document.querySelector('#taste-capture');
+captureForm.onsubmit=async event=>{
+ event.preventDefault();
+ const name=captureForm.elements.participant.value.trim();
+ const status=document.querySelector('#capture-status');
+ if(!name){status.textContent='이름이나 별명을 입력해 주세요.';return;}
+ const button=captureForm.querySelector('button');
+ button.disabled=true;
+ try{
+  const picture=document.createElement('canvas'),ink=picture.getContext('2d');
+  const cards=[...tasteResults.querySelectorAll('.taste-result')];
+  function wrap(text,width){
+   const lines=[];let line='';
+   for(const char of text){
+    if(line&&ink.measureText(line+char).width>width){lines.push(line);line='';}
+    line+=char;
+   }
+   return [...lines,line];
+  }
+  picture.width=1000;
+  ink.font='16px sans-serif';
+  const details=cards.map(card=>wrap(card.querySelector('.taste-explanation')?.textContent||'',440));
+  const tags=wrap([...chosenTags].map(id=>tagOptions.get(id).label).join(' · '),920);
+  const header=124+tags.length*25;
+  const rows=[];
+  for(let i=0;i<cards.length;i+=2)rows.push(292+24*Math.max(details[i].length,details[i+1]?.length||0));
+  picture.height=header+rows.reduce((sum,row)=>sum+row,0)+28;
+  ink.fillStyle='#101010';ink.fillRect(0,0,picture.width,picture.height);
+  ink.fillStyle='#fff';ink.font='bold 32px sans-serif';ink.fillText('Portfolio Portraits',32,53);
+  ink.font='20px sans-serif';ink.fillText(name+' · 취향으로 찾기',32,89);
+  ink.font='16px sans-serif';
+  tags.forEach((line,i)=>ink.fillText(line,32,119+i*25));
+  let y=header;
+  for(let i=0;i<cards.length;i++){
+   const card=cards[i],x=32+(i%2)*476;
+   const svg=card.querySelector('svg').cloneNode(true);
+   svg.removeAttribute('style');svg.setAttribute('width','460');svg.setAttribute('height','259');
+   const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(svg)],{type:'image/svg+xml;charset=utf-8'}));
+   try{
+    const image=new Image();image.src=url;await image.decode();
+    ink.fillStyle='#fff';ink.fillRect(x,y,460,259);ink.drawImage(image,x,y);
+   }finally{URL.revokeObjectURL(url);}
+   ink.fillStyle='#fff';ink.font='bold 17px sans-serif';
+   ink.fillText(card.querySelector('strong').textContent+' · '+card.querySelector('.taste-score').textContent,x,y+282,460);
+   ink.font='16px sans-serif';ink.fillStyle='#ddd';
+   details[i].forEach((line,j)=>ink.fillText(line,x,y+306+j*24));
+   if(i%2===1)y+=rows[Math.floor(i/2)];
+  }
+  const file=await new Promise(resolve=>picture.toBlob(resolve,'image/png'));
+  if(!file)throw Error('PNG');
+  const url=URL.createObjectURL(file),link=document.createElement('a');
+  link.href=url;link.download='Portfolio Portraits - '+name.replace(/[\/:*?"<>|]/g,'_')+'.png';
+  link.click();setTimeout(()=>URL.revokeObjectURL(url),10000);
+  status.textContent='PNG를 저장했어요. Drive에서 파일을 올려주세요.';
+ }catch{status.textContent='캡처를 저장하지 못했어요. 다시 시도해 주세요.';}
+ finally{button.disabled=false;}
+};
+
 function setTasteView(open){
  if(open){
   select(null,{returnMotion:false});
